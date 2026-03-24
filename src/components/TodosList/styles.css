@@ -1,0 +1,36 @@
+.todoList-container {
+   margin-top: 20px;
+}
+
+.todoList {
+  display: flex;
+  flex-direction: column;
+
+}
+
+loading-state {
+  color: blue;
+  font-size: 18px;
+}
+
+error-state {
+  color:#ff00fb;
+  font-size: 25px;
+}
+
+.retry-button {
+  padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    max-width: max-content;
+}
+
+.spinner {
+    display: flex;
+    margin: 20px ;
+
+}

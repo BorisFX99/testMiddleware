@@ -1,0 +1,22 @@
+p,h1,h2,h3,h4 {
+  margin: 0;
+}
+.todo-container {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  border: 3px solid brown;
+  border-radius: 10px;
+}
+
+.todoTitle {
+font-size: 25px;
+}
+
+.todoNotComplited {
+  color: #a70202;
+}
+
+.todoComplited {
+  color: green;
+}
